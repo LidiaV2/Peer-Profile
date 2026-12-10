@@ -4,8 +4,7 @@ body {
   font-family: sans-serif;
   color: #043825;
 
-  background-image: url("https://i.pinimg.com/originals/97/27/45/972745318364828437080ee75019b853.gif");
-  backface-visibility: 25%;
+  background-image: url("https://i.pinimg.com/originals/97/27/45/972745318364828437080ee75019b853.gif") , 25%;
   background-attachment: fixed;
   background-size:cover;
   /*https://i.pinimg.com/originals/97/27/45/972745318364828437080ee75019b853.gif */
