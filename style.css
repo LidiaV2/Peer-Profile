@@ -23,8 +23,6 @@ body {
 
   display: flex;
   flex-direction: column; 
-  align-items: left;    
-  text-align: left;
   
   margin-bottom: 10em auto;
   margin-left:2em ;
@@ -63,14 +61,12 @@ body {
   */
   display: flex;
   flex-direction: column; 
-  align-items: left;    
-  text-align: left;
+  align-items: right;    
+  text-align: right;
   
 
-  flex: 1;
   background-color: rgba(255, 255, 255, 0.03);
-  padding: 1em;
-  border-radius: 6px;
+  border-radius: 4px;
   height: 800px;
   width: 800px;
 }
