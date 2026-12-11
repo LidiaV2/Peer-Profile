@@ -34,16 +34,28 @@ body {
   margin-left: 25px;
 }
 
-/*
 .ss-pfp img {
+  /*
   width: 90px;
   border-radius: 50%;
   border: 3px solid;
   object-fit: cover;
   float: right;
   margin: 2em;
+  */
+  height: 40px;
+  width: 40px;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  object-fit: cover;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  text-align: center;
 }
-*/
+
+
+
 
 
 /*Section 2*/
